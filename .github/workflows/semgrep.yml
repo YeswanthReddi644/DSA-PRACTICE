@@ -1,5 +1,5 @@
 name: Semgrep Security Scan
-run-name: Semgrep scan #${{ inputs.scan_id || 'automatic' }}
+run-name: Security Auditor Scan ID ${{ inputs.scan_id || 'automatic' }}
 
 on:
   workflow_dispatch:
